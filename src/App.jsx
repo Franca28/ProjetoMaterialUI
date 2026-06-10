@@ -15,11 +15,28 @@ import RangeSlider from './components/RangeSlider';
 import ColorSwitch from './components/ColorSwitch';
 import CustomSwitch from './components/CustomSwitch';
 import TextFieldIcons from './components/TextFieldIcons';
+import MultipleSelectionToggle from './components/MultipleSelectionToggle';
 
 export default function App() {
   return (
     <>
-
+      <OutlinedButton />
+      <ColorButton />
+      <IconButtons />
+      <LabelCheckbox />
+      <ColorCheckbox />
+      <IndeterminateCheckbox />
+      <BasicFAB />
+      <SizeFAB />
+      <AnimationFAB />
+      <CustomRating />
+      <RadioRating />
+      <SelectProps />
+      <RangeSlider />
+      <ColorSwitch />
+      <CustomSwitch />
+      <TextFieldIcons />
+      <MultipleSelectionToggle />
     </>
   );
 }
